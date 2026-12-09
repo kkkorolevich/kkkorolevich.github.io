@@ -1,0 +1,81 @@
+/* Сайт-визитка. Простые правила, чтобы понять принцип HTML + CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #1e1e2e;              /* тёмный фон */
+  color: #cdd6f4;                    /* цвет текста */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;                 /* центрируем карточку по вертикали */
+  padding: 20px;
+}
+
+.card {
+  background: #2a2a3c;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;               /* круглое фото */
+  object-fit: cover;                 /* фото не растянется, а обрежется красиво */
+  border: 3px solid #89b4fa;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.role {
+  color: #89b4fa;
+  margin-top: 6px;
+}
+
+h2 {
+  font-size: 15px;
+  text-transform: uppercase;        /* заголовки — капсом */
+  letter-spacing: 1px;
+  color: #89b4fa;
+  border-bottom: 1px solid #45475a; /* линия под заголовком */
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+.links {
+  list-style: none;
+}
+
+.links a {
+  color: #cdd6f4;
+  text-decoration: none;            /* убираем подчёркивание */
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s;      /* плавная подсветка при наведении */
+}
+
+.links a:hover {
+  background: #45475a;
+}
